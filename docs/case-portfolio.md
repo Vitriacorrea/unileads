@@ -36,7 +36,7 @@ Google Sheets, Google Apps Script e JavaScript. Evolução incremental com funç
 As suítes possuem escopos e sobreposições diferentes; não equivalem a cobertura integral. Não há métricas de impacto operacional validadas.
 
 ## Demonstração
-[HTML independente](../examples/demo-s16.html): baixe o arquivo e abra no navegador. Sem autenticação, dados reais, acesso a planilhas ou escrita. O código público exemplifica princípios de engenharia, não contém a lógica institucional.
+[Abra a fila de acompanhamento no navegador](https://vitriacorrea.github.io/unileads/). Para explorar offline, baixe o [HTML independente](../examples/demo-s16.html). Sem autenticação, dados reais, acesso a planilhas ou escrita. O código público exemplifica princípios de engenharia, não contém a lógica institucional.
 
 ## Conciliação e homologação sintética
 
