@@ -3,6 +3,16 @@
 ## Problema e solução
 Controles educacionais dispersos dificultam priorização, rastreabilidade e reconciliação de indicadores. A proposta integra fontes, validações, CRMs, tarefas, indicadores e históricos.
 
+## Do problema ao critério de aceite
+
+| Necessidade da operação | Regra | Como conferir em homologação |
+| --- | --- | --- |
+| Priorizar pendências por matrícula | Uma pessoa pode ter vínculos com situações distintas. | Usar duas matrículas sintéticas da mesma pessoa. Um alerta de um vínculo deve preservar a situação do outro. |
+| Interpretar o indicador comercial | Uma captura ausente e uma captura válida com zero aceites têm significados diferentes. | Comparar dois períodos, um sem captura e outro com captura válida sem aceites elegíveis. Só o segundo representa zero confirmado. |
+| Corrigir uma importação sem perder trabalho manual | O lote deve permitir reversão e preservar as colunas mantidas pela equipe. | Registrar o estado inicial, aplicar dois lotes sintéticos e reverter em ordem inversa. Comparar os vínculos e os campos manuais com a amostra inicial. |
+
+Os critérios acima orientam a leitura das [regras de negócio](regras-de-negocio.md), do [modelo de dados](estrutura-de-dados.md) e dos [registros de homologação](testes-e-homologacao.md).
+
 ## Arquitetura
 Google Sheets, Google Apps Script e JavaScript. Evolução incremental com funções puras, adaptadores de compatibilidade, laboratório isolado de leitura e validações explícitas. Node.js e Python apoiam QA e recuperação de artefatos.
 
