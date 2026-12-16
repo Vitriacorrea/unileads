@@ -10,7 +10,7 @@ Processos comerciais, acadêmicos e administrativos distribuídos entre relatór
 ## Solução
 Centralização das fontes, validação de dados, CRMs especializados, filas de trabalho, indicadores, tarefas, agendas, SLA e manuais operacionais.
 
-| Domínio | Entregas |
+| Domínio | Escopo documentado |
 |---|---|
 | Comercial | Leads, matrículas, metas, pré-análise e pós-venda |
 | Acadêmico | Obrigações, avaliações, extensão e agenda |
@@ -32,7 +32,9 @@ flowchart LR
 
 ## Demonstração e estudo de caso
 - [Estudo de caso e evidências](docs/case-portfolio.md)
-- [Demo interativa com dados fictícios](examples/demo-s16.html) — baixe o HTML e abra no navegador; não depende do Apps Script.
+- [Abrir a demonstração no navegador](https://vitriacorrea.github.io/unileads/) · [HTML para uso offline](examples/demo-s16.html)
+
+Experimente buscar `DEMO-01` para comparar registros e pessoas. Depois selecione **Agenda** para observar uma fonte indisponível. A página lê apenas uma amostra fixa. As importações e reversões descritas no estudo de caso foram verificadas em homologação e não fazem parte desta demonstração.
 
 ## Documentação
 - [Arquitetura](docs/arquitetura.md)
