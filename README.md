@@ -2,7 +2,7 @@
 
 Sistema integrado de gestão educacional e inteligência operacional, desenvolvido com JavaScript, Google Apps Script e Google Sheets.
 
-> Case de portfólio. Documentação anonimizada, sem dados de estudantes, credenciais ou acesso ao ambiente de produção. Evolução 1.0: candidata interna S11, laboratório de conciliação H08-B2 e demonstração pública S16. A versão 1.0 permanece bloqueada.
+**Estágio:** demonstração pública S16 e homologação em ambiente sintético. A liberação da versão 1.0 depende de ensaio de migração, validação das permissões e autorização.
 
 ## Problema
 Processos comerciais, acadêmicos e administrativos distribuídos entre relatórios, controles e históricos dificultavam a priorização de atividades, a rastreabilidade e a análise gerencial.
@@ -30,8 +30,8 @@ flowchart LR
  D --> H[Históricos]
 ```
 
-## Explore o case
-- [Case técnico e evidências](docs/case-portfolio.md)
+## Demonstração e estudo de caso
+- [Estudo de caso e evidências](docs/case-portfolio.md)
 - [Demo interativa com dados fictícios](examples/demo-s16.html) — baixe o HTML e abra no navegador; não depende do Apps Script.
 
 ## Documentação
@@ -56,4 +56,6 @@ O desenvolvimento combina levantamento de requisitos, regras de negócio, análi
 ## Evolução do projeto
 As 16 sprints de desenvolvimento e consolidação do case possuem entregáveis documentados. S11 é a candidata interna; S12 integra os protótipos de leitura em laboratório; S13 mapeia divergências; S14 prepara homologação; S15 valida recuperação local de artefatos; S16 disponibiliza o case e a demonstração independente com 11 verificações executadas no Chromium.
 
-Na H08-B2, foram testadas prévias dos CRMs e a planilha sintética foi verificada no Google Sheets. A homologação do Apps Script, as rotinas de escrita, as integrações operacionais, a migração autorizada e a medição de impacto seguem pendentes. A versão 1.0 não está liberada. Não houve atualização em produção nas sprints de reestruturação. Este projeto possui apoio de IA e não é um produto oficial da instituição. Este repositório público não contém código de produção ou dados reais.
+A conciliação foi exercitada em dados sintéticos. H08-C e H08-D registram importação e reversão de lotes no Apps Script. A regressão H09 reúne verificações locais e conferência na planilha de homologação. Consulte os [resultados por etapa](docs/testes-e-homologacao.md) e as [decisões sobre identidade e captura ausente](docs/case-portfolio.md).
+
+O estudo de caso foi desenvolvido com apoio de IA. A demonstração utiliza dados fictícios e funciona sem acesso ao ambiente institucional. O projeto é independente e a medição de impacto operacional segue pendente.
